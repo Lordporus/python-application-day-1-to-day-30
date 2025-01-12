@@ -1,0 +1,36 @@
+**Setup**
+1. Clone the repository:
+
+git clone https://github.com/lordporus/quiz-app.git
+cd quiz-app
+2. Install dependencies: 
+
+Create and activate a virtual environment (optional but recommended), then install the dependencies:
+python -m venv venv
+source venv/bin/activate  # On Windows, use `venv\Scripts\activate`
+pip install -r requirements.txt
+
+
+3. Set the image path: Ensure you have an image file for the background, and set the correct path in the code:
+
+background_img = PhotoImage(file="C:/path/to/your/image.png")
+
+4. Run the application: After the necessary setup, run the main.py file:
+
+python main.py
+
+
+**How to Play**
+Select a Category: Choose a category from the dropdown list. Categories include General Knowledge, Science & Nature, Entertainment, and more.
+Select a Difficulty: Choose the difficulty level (Easy, Medium, or Hard).
+Choose a Time Limit: Select the time limit for each question (10, 15, or 20 seconds).
+Answer the Questions: The quiz will present multiple-choice questions. Click on the options to answer.
+End of Quiz: After answering all the questions, the application will show your score.
+
+
+License: 
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+Acknowledgements:
+Open Trivia Database for providing free trivia questions.
+Tkinter for the GUI framework.

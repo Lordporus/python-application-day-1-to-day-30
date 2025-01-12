@@ -1,0 +1,63 @@
+Requirements:
+
+1.Python 3.x
+2.tkinter (for GUI)
+3.Pillow (for image handling)
+4.pyotp (for two-factor authentication)
+5.cryptography (for encryption)
+6.bcrypt (for hashing passwords)
+7.secrets (for secure password generation)
+
+
+**Installation**
+1.Clone the repository:
+
+git clone https://github.com/Lordporus/trendy-password-manager.git
+
+2. Navigate to the project directory:
+
+cd trendy-password-manager
+
+3.Install dependencies: You can install the required Python libraries using pip:
+
+pip install -r requirements.txt
+
+4. Run the application: Simply run the Python script to start the application:
+python password_manager.py
+
+
+
+
+**How to Use**
+1. Set Master Password: When you first open the app, you'll be prompted to set a master password. This password will protect access to your password manager.
+
+2. Store Passwords: You can store passwords for different services by entering the service name and the password. The app will encrypt and store your passwords.
+
+3. Retrieve Passwords: To retrieve a stored password, simply enter the service name, and the app will decrypt and display the password.
+
+4. Password Generation: The app can generate random passwords for you with a specified length (between 8 and 32 characters).
+
+5. Backup and Restore: You can backup your passwords to a file and restore them later if needed.
+
+6. Password Expiry: When storing passwords, you can check whether the stored passwords are expired and need to be changed.
+
+7. Two-Factor Authentication (2FA): You can generate 2FA codes for services and verify them when prompted.
+
+
+
+**Security Features**
+
+Encryption: Passwords are encrypted using the Fernet encryption scheme to ensure they are stored securely.
+
+Hashing: The master password is hashed using bcrypt to prevent storing it in plain text.
+
+Password Strength: The application validates the strength of your passwords to ensure they meet security standards.
+
+Backup & Restore: Your passwords can be securely backed up and restored to prevent data loss.
+
+
+Feel free to adjust the content as per your actual setup, such as repository URL, any additional features, or changes.
+
+
+
+
